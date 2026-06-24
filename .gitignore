@@ -1,0 +1,12 @@
+*.log
+*.txt
+sim_crypto_state.json
+sim_momentum_state.json
+news_scout_predictions.json
+news_sentiment_cache.json
+top50_graph_data.json
+correlations.json
+klines_cache_1m/
+__pycache__/
+*.pyc
+.env
